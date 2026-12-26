@@ -1,8 +1,11 @@
-### B.A. Mathematics (Boston College '26) | Geospatial Data & Remote Sensing | Python, SQL/PostGIS, Google Earth Engine
+### B.A. Mathematics (Boston College '26) | Geospatial Data & Remote Sensing | Python, JavaScript, Google Earth Engine
+Seeking entry-level GIS, remote sensing and geospatial data roles starting June–September 2027.
 
-**Core stack:** Python (geopandas, rasterio, numpy) · SQL/PostGIS · Google Earth Engine · JavaScript · QGIS
+**Stack:** Python · JavaScript · Google Earth Engine · Sentinel-2 · Git · LaTeX · Excel | **Building:** SQL, PostgreSQL/PostGIS
 
-**Featured projects**
-- [Honolulu Shallow Coastal Bathymetry](https://github.com/jrefermat/Satellite-Bathymetry): Sentinel-2 Stumpf band-ratio prototype in Earth Engine ([app](https://natural-night-506114-p9.projects.earthengine.app/view/sdbathymetry))
-- [Amazon Canopy Health](https://github.com/jrefermat/Amazon-Canopy-EHI): per-pixel NDVI trend regression and a composite health index, 2020–2024 ([app](https://natural-night-506114-p9.projects.earthengine.app/view/amazon-ehi-tracker))
-- [Boston Transit Spatial ETL](https://github.com/jrefermat/boston-transit-spatial-etl-postgis): *upcoming*, planned PostGIS pipeline for transit data
+**Flagship work**
+- [Amazon Canopy Health](https://github.com/jrefermat/Amazon-Canopy-EHI): per-pixel OLS NDVI trends and a composite health index, with stated limitations ([app](https://natural-night-506114-p9.projects.earthengine.app/view/amazon-ehi-tracker))
+- [Honolulu Shallow Coastal Bathymetry](https://github.com/jrefermat/Satellite-Bathymetry): Stumpf band-ratio and regression prototype, currently on synthetic depths ([app](https://natural-night-506114-p9.projects.earthengine.app/view/sdbathymetry))
+- [Boston Transit Spatial ETL](https://github.com/jrefermat/boston-transit-spatial-etl-postgis): *planned* Python + PostGIS pipeline
+
+**UI / JavaScript craft:** [BiomeGuessr](https://github.com/jrefermat/BiomeGuessr) · [WWII Theater Map](https://github.com/jrefermat/europe-map)
