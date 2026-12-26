@@ -8,4 +8,4 @@ Seeking entry-level GIS, remote sensing and geospatial data roles starting Juneâ
 - [Honolulu Shallow Coastal Bathymetry](https://github.com/jrefermat/Satellite-Bathymetry): Stumpf band-ratio and regression prototype, currently on synthetic depths ([app](https://natural-night-506114-p9.projects.earthengine.app/view/sdbathymetry))
 - [Boston Transit Spatial ETL](https://github.com/jrefermat/boston-transit-spatial-etl-postgis): *planned* Python + PostGIS pipeline
 
-**UI / JavaScript craft:** [BiomeGuessr](https://github.com/jrefermat/BiomeGuessr) Â· [WWII Theater Map](https://github.com/jrefermat/europe-map)
+**UI / JavaScript craft:** [BiomeGuessr](https://github.com/jrefermat/BiomeGuessr)
